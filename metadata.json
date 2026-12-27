@@ -1,0 +1,6 @@
+{
+  "name": "FreshBuyer",
+  "description": "A simple web app that helps farmers find 3 nearby sample vegetable buyers based on crop name, quantity, and location.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
