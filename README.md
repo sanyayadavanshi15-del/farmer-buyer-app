@@ -1,20 +1,9 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# FreshBuyer
 
-# Run and deploy your AI Studio app
+A practice app that helps farmers find nearby vegetable buyers before their produce spoils.
 
-This contains everything you need to run your app locally.
+- Enter vegetable name, quantity and location
+- See 3 sample buyers with price and distance
+- Built with Google AI Studio
 
-View your app in AI Studio: https://ai.studio/apps/987b1d3e-e474-403d-a292-dafe095feaab
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Note: All buyers, prices and distances are sample data.
